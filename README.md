@@ -115,7 +115,8 @@ jupyter >= 1.0
 
 ## 👤 Author
 
-Dibuat untuk keperluan portfolio Data Science.  
+**Devin Novansyah**
+- GitHub: [@devin-novansyah16](https://github.com/devin-novansyah16) 
 Inspired by open data dari [BPS Indonesia](https://www.bps.go.id).
 
 ---
